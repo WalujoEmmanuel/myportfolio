@@ -1,532 +1,215 @@
 <!DOCTYPE html>
-<!--[if IE 8]> <html lang="en" class="ie8"> <![endif]-->
-<!--[if IE 9]> <html lang="en" class="ie9"> <![endif]-->
-<!--[if !IE]><!-->
 <html lang="en">
-    <!--<![endif]-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emmanuel Walujo, full stack developer</title>
+<meta name="claude:search" content="Portfolio website of a full stack developer, with featured projects, work experience, skills and testimonials. A switch shows all work, frontend work or backend work. Yellow opening screen with a portrait.">
+<meta name="description" content="Software developer in Toronto building frontend, backend and full-stack web applications.">
+<meta property="og:title" content="Emmanuel Walujo, full stack developer">
+<meta property="og:description" content="Software developer in Toronto building frontend, backend and full-stack web applications.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://walujoemmanuel.github.io/myportfolio/">
+<meta property="og:image" content="https://walujoemmanuel.github.io/myportfolio/assets/images/work/share.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gabarito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/portfolio.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<header class="hero">
+  <div class="wrap">
+    <div class="intro">
+      <h1>Emmanuel Walujo</h1>
+      <p class="role" id="role" aria-live="polite">Full stack developer</p>
+      <p class="lead">I’ve built web applications since 2017. On the frontend I work mainly with React, Next.js and TypeScript. On the backend I build APIs and microservices with Node.js, NestJS and Go.</p>
+      <p class="acts"><a class="btn" href="mailto:walujoemmanuel@gmail.com">Email me</a><a href="https://www.linkedin.com/in/emmanuel-walujo/">LinkedIn</a><a href="https://github.com/WalujoEmmanuel">GitHub</a></p>
+    </div>
+    <div class="me"><img src="assets/images/work/emmanuel.webp" width="1000" height="1400" alt="Emmanuel Walujo"></div>
+  </div>
+</header>
 
-    <head>
-        <title>Emmanuel Walujo | Portfolio | Front-End Developer | React • Next.js • TypeScript | Accessibility (AODA/WCAG) Advocate | Building Scalable, Human-Centered Web Apps</title>
-        <!-- Meta -->
-        <meta charset="utf-8"/>
-        <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-        <meta name="description" content="A FullStack developer building delightfully awesome things. You can find out more about me, have a look at some things I&#039;ve built"/>
-        <meta name="keywords" content="Emmanuel Walujo, Software Developer, Programmer Portfolio, Developer Portfolio, FullStack Developer, Frontend Developer, API Developer, Front-End Developer, React, Next.js, TypeScript, Accessibility, AODA, WCAG, Advocate, Building, Scalable Web Apps, Human-Centered Web Apps"/>
-        <meta name="revised" content="18/05/2024"/>
-        <meta name="author" content="Emmanuel Walujo"/>
+<div class="bar">
+  <div class="wrap">
+    <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  </nav>
+    <div class="switch" role="group" aria-label="Choose which work to show">
+      <span>MY WORK:</span>
+      <button type="button" data-role="all" aria-pressed="true">All roles</button>
+      <button type="button" data-role="frontend" aria-pressed="false">Frontend</button>
+      <button type="button" data-role="backend" aria-pressed="false">Backend</button>
+    </div>
+  </div>
+</div>
 
-        <meta property="og:title" content="Portfolio | Emmanuel Walujo - FullStack Developer &amp; Software Developer" />
-        <meta property="og:description" content="A FullStack developer building delightfully awesome things. You can find out more about me, have a look at some things I&#039;ve built" />
-        <meta property="og:url" content="https://walujoemmanuel.github.io/myportfolio/" />
-        <meta property="og:site_name" content="Portfolio | Emmanuel Walujo - FullStack Developer" />
-        <meta property="og:type" content="website" />
-        <meta property="og:image" content="https://walujoemmanuel.github.io/myportfolio/assets/images/profile.jpg" />
+<main>
+  <section id="work" aria-labelledby="h-work">
+    <h2 id="h-work" class="wrap">Work</h2>
+    <article class="feature dwella">
+      <div class="head">
+        <h3>Dwella</h3>
+        <p class="when">2026, personal project</p>
+        <p class="what">A property platform for renting, buying and managing homes.</p>
+      </div>
+      <figure>
+        <img class="web" src="assets/images/work/dwella-web.jpg" width="1373" height="858" alt="Dwella website home page with property search" loading="lazy">
+        <img class="phone" src="assets/images/work/dwella.jpg" width="640" height="1301" alt="Dwella mobile app home screen with property listings" loading="lazy">
+      </figure>
+      <div class="copy">
+        <ul>
+          <li data-for="frontend backend">Built the public website, admin panel, mobile app and API in one codebase, sharing types, validation and a typed API client.</li>
+          <li data-for="frontend">Built map search, bookings, messaging, reviews, notifications and multi-currency display.</li>
+          <li data-for="frontend">Built admin tools for moderation, analytics, audit logs and user management.</li>
+          <li data-for="backend">Built the NestJS and PostgreSQL API with role and ownership checks, plus end-to-end tests for sign-in and permissions.</li>
+          <li data-for="backend">Added AI search and a support assistant using Google Gemini.</li>
+          <li data-for="frontend">Fixed unread notification counts going out of date between the bell and the notifications page.</li>
+        </ul>
+        <p class="stack"><b>Built with</b> Next.js, React, TypeScript, Tailwind CSS, React Native, NestJS, Prisma, PostgreSQL</p>
+        <p><a href="https://dwella-website.vercel.app">Visit Dwella</a></p>
+      </div>
+    </article>
+    <article class="feature floor">
+      <div class="head">
+        <h3>The Floor</h3>
+        <p class="when">2022</p>
+        <p class="what">A platform where creators share content and events with paying supporters.</p>
+      </div>
+      <figure><img src="assets/images/work/thefloor.jpg" width="1400" height="869" alt="The Floor feed showing creator posts" loading="lazy"></figure>
+      <div class="copy">
+        <ul>
+          <li data-for="frontend">Built admin screens for memberships, posts, comments and events.</li>
+          <li data-for="frontend">Added filters, pagination, batch delete, previews, drafts and publishing controls.</li>
+          <li data-for="frontend backend">Built event analytics, sales figures and CSV exports.</li>
+          <li data-for="backend">Wrote the GraphQL schema and resolvers behind the admin screens, and added missing permission rules.</li>
+        </ul>
+        <p class="stack"><b>Built with</b> React, Next.js, TypeScript, GraphQL, Node.js, SCSS</p>
+        <p><a href="https://thefloor.com/">Visit The Floor</a></p>
+      </div>
+    </article>
+    <article class="feature famunera">
+      <div class="head">
+        <h3>Famunera</h3>
+        <p class="when">2022 – 2023</p>
+        <p class="what">An online marketplace for agricultural products.</p>
+      </div>
+      <figure><img src="assets/images/work/famunera.jpg" width="1400" height="700" alt="Famunera marketplace home page" loading="lazy"></figure>
+      <div class="copy">
+        <ul>
+          <li data-for="frontend">Built a multi-stage workflow for tracing produce from outgrower to shipment.</li>
+          <li data-for="frontend backend">Added product inquiries, quotations and chat, on both the website and the API.</li>
+          <li data-for="frontend">Built the order screens, attachments and forms that exporters use at each stage.</li>
+          <li data-for="backend">Extended the traceability tables and order endpoints behind the workflow.</li>
+        </ul>
+        <p class="stack"><b>Built with</b> React, Next.js, Redux, Socket.IO, Node.js, Express, Prisma</p>
+        <p><a href="https://www.famunera.com">Visit Famunera</a></p>
+      </div>
+    </article>
+    <div class="more wrap">
+      <article>
+        <img src="assets/images/work/tubayo.jpg" width="900" height="463" alt="Tubayo screen" loading="lazy">
+        <h3>Tubayo</h3>
+        <p class="when">Earlier work</p>
+        <p>A travel marketplace where travellers book rooms and experiences with locals.</p>
+        
+        <p class="stack"><b>Built with</b> React, Redux, Node.js, Express, MongoDB</p>
+        <p><a href="https://tubayo.com/">Visit Tubayo</a></p>
+      </article>
+      <article>
+        <img src="assets/images/work/school.jpg" width="900" height="420" alt="Integrated School Management System screen" loading="lazy">
+        <h3>Integrated School Management System</h3>
+        <p class="when">Earlier work</p>
+        <p>School software for registration, attendance, reports and accounts.</p>
+        
+        <p class="stack"><b>Built with</b> PHP, CodeIgniter, MySQL, JavaScript</p>
+        <p><a href="https://sms.saipali.education/v4isms">Visit Integrated School Management System</a></p>
+      </article>
+    </div>
 
-        <!-- Twitter Cards Meta -->
-        <meta name="twitter:card" content="summary" />
-        <meta name="twitter:site" content="@WalujoEmmanuel" />
-        <meta name="twitter:creator" content="@WalujoEmmanuel" />
-        <meta name="twitter:url" content="https://walujoemmanuel.github.io/myportfolio/" />
-        <meta name="twitter:title" content="Portfolio | Emmanuel Walujo - FullStack Developer" />
-        <meta name="twitter:description" content="Hi, I’m Emmanuel, a Front-End Developer passionate about building accessible, human-centered web apps with React, Next.js, and TypeScript. I love turning complex ideas into fast, inclusive, and scalable experiences that work for everyone." />
-        <meta name="twitter:image" content="https://walujoemmanuel.github.io/myportfolio/assets/images/profile.jpg" />
-        <!-- end Meta -->
+    <div class="side wrap">
+      <h3>Side projects</h3>
+      <article>
+        <h4>Securlist <span>2024</span></h4>
+        <p>A web platform with business leads and job-seeker profiles. I worked on the React website and the Express API, including landing pages, request forms and file uploads.</p>
+      </article>
+      <article>
+        <h4>Softrezi <span>2021</span></h4>
+        <p>A student accommodation platform. I worked across the React website and admin dashboard, and the NestJS services for property listings, search and bookings.</p>
+      </article>
+    </div>
+  </section>
 
-        <link rel="shortcut icon" href="favicon.ico">
-        <!-- small devices icons -->
-        <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon.png">
-        <link rel="apple-touch-startup-image" href="assets/images/profile.jpg">
-        <link rel="icon" type="image/png" href="favicon-32x32.png" sizes="32x32">
-        <link rel="icon" type="image/png" href="favicon-16x16.png" sizes="16x16">
-        <link rel="manifest" href="manifest.json">
-        <link rel="mask-icon" href="safari-pinned-tab.svg" color="#5bbad5">
-        <meta name="msapplication-TileColor" content="#2b5797">
-        <meta name="theme-color" content="#ffffff">
-        <!-- XXXX -->
+  <section id="experience" class="wrap" aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+    <article class="job">
+      <div><h3>Frontend Engineer</h3><p class="co"><a href="https://thryfter.com/">Thryfter</a></p><p class="when">July 2025 – April 2026</p></div>
+      <ul>
+          <li data-for="frontend">Worked on the frontend of a live-commerce platform where buyers and sellers trade thrift and vintage goods through live auctions.</li>
+          <li data-for="backend">Supported the backend team on NestJS and Go microservices.</li>
+          <li data-for="backend">Built background email processing for the payments service in NestJS, using Bull and Redis queues.</li>
+        </ul>
+    </article>
+    <article class="job">
+      <div><h3>Frontend Developer</h3><p class="co"><a href="https://helpusdefend.com/">Help Us Defend</a></p><p class="when">2023 – 2024<br>Toronto, part-time contract</p></div>
+      <ul>
+          <li data-for="frontend">Built and refactored the checkout’s billing, shipping and payment forms in React, moving them to a shared React Hook Form provider.</li>
+          <li data-for="frontend">Added an option to fill billing details from shipping details, and fixed country fields, validation and labels.</li>
+          <li data-for="frontend">Moved shared SCSS into common files across 85 files, cutting about 300 lines overall.</li>
+          <li data-for="frontend">Connected the email signup form to its API and updated its automated tests.</li>
+          <li data-for="frontend backend">Worked in a multi-developer GitLab repository with code review and a Docker and Kubernetes deployment pipeline.</li>
+        </ul>
+    </article>
+    <article class="job">
+      <div><h3>Senior Software Engineer</h3><p class="co"><a href="https://technobraingroup.com/">Techno Brain Group</a></p><p class="when">January 2021 – November 2023<br>Kampala</p></div>
+      <ul>
+          <li data-for="frontend">Built React and TypeScript dashboards with real-time data visualization.</li>
+          <li data-for="frontend backend">Designed and integrated REST, SOAP and GraphQL APIs for secure data exchange.</li>
+          <li data-for="backend">Built GraphQL microservices with Node.js, NestJS and Go (Gin).</li>
+          <li data-for="backend">Improved performance through caching and tuning.</li>
+          <li data-for="frontend backend">Wrote automated tests with Jest, Mocha and Testify.</li>
+          <li data-for="frontend backend">Implemented CI/CD pipelines using Docker and Kubernetes.</li>
+          <li data-for="frontend backend">Mentored junior developers and contributed to architecture decisions.</li>
+        </ul>
+    </article>
+    <article class="job">
+      <div><h3>Software Developer</h3><p class="co">Xeacia</p><p class="when">June 2017 – December 2020<br>Kampala</p></div>
+      <ul>
+          <li data-for="backend">Built SaaS products with Node.js and PHP (Laravel, CodeIgniter).</li>
+          <li data-for="backend">Developed REST APIs in JavaScript and Python, and integrated third-party services.</li>
+          <li data-for="frontend">Built interactive user interfaces with React.</li>
+          <li data-for="backend">Developed secure applications, including systems with biometric features.</li>
+          <li data-for="backend">Maintained and modernized Django and Flask applications.</li>
+          <li data-for="frontend backend">Tested and debugged releases, and took part in daily stand-ups and sprint planning.</li>
+        </ul>
+    </article>
+    <article class="job">
+      <div><h3>Education</h3><p class="when">August 2015 – May 2018</p></div>
+      <p><b>Diploma, Computer Software Engineering</b><br>Sai Pali Institute of Technology &amp; Management</p>
+    </article>
+  </section>
 
-        <link href="https://fonts.googleapis.com/css?family=Lato:300,400,300italic,400italic" rel="stylesheet" type="text/css">
-        <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700" rel="stylesheet" type="text/css">
-        <!-- Global CSS -->
-        <link rel="stylesheet" href="assets/plugins/bootstrap/css/bootstrap.min.css">
-        <!-- Plugins CSS -->
-        <link rel="stylesheet" href="assets/plugins/font-awesome/css/font-awesome.css">
-        <!-- Theme CSS -->
-        <link id="theme-style" rel="stylesheet" href="assets/css/styles.min.css">
+  <section id="skills" aria-labelledby="h-skills">
+    <div class="wrap">
+      <h2 id="h-skills">Skills</h2>
+      <dl><div data-for="frontend"><dt>Frontend</dt><dd>React, Next.js, TypeScript, JavaScript, Redux Toolkit, React Hook Form, HTML, CSS/SCSS, Tailwind CSS, Material UI, accessibility (ARIA, semantic HTML)</dd></div><div data-for="backend"><dt>Backend</dt><dd>Node.js, NestJS, Express, Go, REST, GraphQL (Apollo), microservices, PHP (Laravel, CodeIgniter), Python (Django, Flask)</dd></div><div data-for="backend"><dt>Databases</dt><dd>PostgreSQL, MySQL, MongoDB, Redis</dd></div><div data-for="frontend backend"><dt>Testing and delivery</dt><dd>Jest, React Testing Library, Docker, Kubernetes, GitLab CI/CD, AWS</dd></div><div data-for="frontend backend"><dt>Ways of working</dt><dd>Git, GitHub, GitLab, code review, Agile teams</dd></div><div><dt>Languages</dt><dd>English (professional), Luganda (native)</dd></div></dl>
+    </div>
+  </section>
 
-        <!-- For scrolling animation -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-        <script type="text/javascript">
-            $( document ).ready( function() {
-                $( window ).scroll( function() {
-                    if( $( this ).scrollTop() > 300 )
-                    {
-                        $( '#scroll' ).fadeIn();
-                    }
-                    else
-                    {
-                        $( '#scroll' ).fadeOut();
-                    }
-                } );
-                $( '#scroll' ).click( function() {
-                    $( "html, body" ).animate( { scrollTop: 0 }, 600 );
-                    return false;
-                } );
-            } );
-        </script>
-        <!---->
-        <script type="application/ld+json">
-            {
-                "@context": "http://schema.org/",
-                "@type": "WebSite",
-                "name": "Emmanuel Walujo Portfolio",
-                "alternateName": "FullStack, Backend, Frontend, Web & Software Developer",
-                "url": "https://walujoemmanuel.github.io/myportfolio/",
-                "potentialAction": {
-                    "@type": "SearchAction",
-                    "target": "Walujo+Emmanuel+portfolio{search_term_string}",
-                    "query-input": "required name=search_term_string"
-                }
-            }
-        </script>
-    </head>
+  <section id="people" class="wrap" aria-labelledby="h-people">
+    <h2 id="h-people">What colleagues say</h2>
+    <div class="quotes"><figure><blockquote>Emmanuel you are an Excellent team worker, we made our many assignments and projects together and you have put a lot of effort into it, Our efforts and teamwork brought us lot of appreciation, all the best Emmanuel.</blockquote><figcaption><b>Innocent Atwau</b><br>Software Development Team lead, Techno Brain</figcaption></figure><figure><blockquote>Emmanuel is a pretty good developer and got a very good knowledge in development. Have ability to learn new things quicker. Have a great future ahead. Good luck.</blockquote><figcaption><b>Paul Balitema</b><br>Software Developer, The Floor</figcaption></figure><figure><blockquote>Emmanuel is a very sincere and hard working professional. Who has versatile hands on - Javascript, Node.js, React.js, Github, Bitbucket, PHP, Linux and more. Am sure he will add value to which ever organization he is working for. Good Luck!</blockquote><figcaption><b>Nicholas Bonny</b><br>Software Developer, Tubayo</figcaption></figure></div>
+  </section>
+</main>
 
-    <body>
-        <!-- BackToTop Button -->
-        <a href="javascript:void(0);" id="scroll" title="Scroll to Top" style="display: none;">Top<span></span></a>
-        <!-- ******HEADER****** -->
-        <header class="header">
-            <div class="container">
-                <img class="profile-image img-responsive pull-left" src="assets/images/profile.jpg" alt="Portfolio | Emmanuel Walujo - FullStack Developer" title="Portfolio | Emmanuel Walujo - FullStack Developer" height="200" width="200" style="box-shadow: 0px 0px 10px #888; border-radius: 100px 100px 100px 100px;"/>
-                <div class="profile-content pull-left">
-                    <h1 class="name">Emmanuel Walujo</h1>
-                    <h2 class="desc">Full Stack Developer | JavaScript | React | Node.js | Python | Go</h2>
-                    <ul class="social list-inline">
-                        <!-- <li><a href="#" target="_blank" title="View StackOverflow profile of Emmanuel Walujo"><i class="fa fa-stack-overflow"></i></a></li> -->
-                        <li><a href="https://github.com/WalujoEmmanuel" target="_blank" title="Github account of Emmanuel Walujo"><i class="fa fa-github"></i></a></li>
-                        <li><a href="https://www.linkedin.com/in/walujo-emmanuel/" target="_blank" title="Linkedin Profile of Emmanuel Walujo"><i class="fa fa-linkedin"></i></a></li>
-                        <!-- <li><a href="https://twitter.com/WalujoEmmanuel" target="_blank" title="Twitter account of Emmanuel Walujo"><i class="fa fa-twitter"></i></a></li> -->
-                        <!-- <li><a href="https://www.facebook.com/walujo.emmanuel" target="_blank" title="Facebook profile of Emmanuel Walujo"><i class="fa fa-facebook"></i></a></li> -->
-                        <!-- <li><a href="https://www.instagram.com/emmanuelwalujo/" target="_blank" title="Instagram profile of Emmanuel Walujo"><i class="fa fa-instagram"></i></a></li> -->
-                    </ul>
-                </div>
-                <!--//profile-->
-                <div class="pull-right">
-                    <a class="btn btn-cta-primary" href="mailto:walujoemmanuel@gmail.com" target="_blank" title="Mail to walujoemmanuel@gmail.com"><i class="fa fa-paper-plane"></i> Mail</a>&nbsp;
-                    <a class="btn btn-info" href="skype:live:.cid.5f8722c5c6c9671?chat" target="_blank" title="Contact Emmanuel Walujo using Skype"><i class="fa fa-skype"></i> CHAT</a>
-                </div>
-            </div>
-            <!--//container-->
-        </header>
-        <!--//header-->
-
-        <div class="container sections-wrapper">
-            <div class="row">
-                <div class="primary col-md-8 col-sm-12 col-xs-12">
-                    <section class="about section">
-                        <div class="section-inner">
-                            <h2 class="heading">About Me</h2>
-                            <div class="content">
-                                <p>Over the past 7+ years, I’ve designed and built web applications for public-sector platforms, SaaS products, and enterprise solutions.</p>
-                                <p>I specialize in front-end architecture, accessibility compliance (AODA/WCAG), and API integration — collaborating with designers, product owners, and backend teams to ship scalable, inclusive, and secure solutions.</p>
-                                <p>I’m passionate about mentoring developers, shaping front-end strategy, and driving digital transformation that improves real-world experiences.</p>
-                                
-                                <br/>
-                                <h4>Experience:</h4>
-                                <p>
-                                    <b>Total Exp. - </b> 7+ Years<br>
-                                    <b>Current Employer - </b><a href="https://helpusdefend.com" title="Frontend React Developer" target="_blank">Help Us Defend, <i>Frontend React Developer</i></a><br>
-                                </p>
-
-                                <br/>
-                                <h4>Skills:</h4>
-                                <p>
-                                    <b>Languages:</b> JavaScript (ES6+), TypeScript, PHP, Python, Go<br />
-                                    <b>Frontend:</b> React, Next.js, Redux, HTML, CSS (Bootstrap, Tailwind, Material-UI, Sass), Accessibility (AODA, WCAG 2.1, WAI-ARIA)<br />
-                                    <b>Backend:</b> Node.js, Express, NestJS, Laravel, Gin, Flask, Django<br />
-                                    <b>Databases:</b> PostgreSQL, MongoDB, MySQL, Redis<br />
-                                    <b>Testing:</b> Jest, Mocha, Cypress, PHPUnit, Testify<br />
-                                    <b>Build tools:</b> Webpack, Babel<br />
-                                    <b>Methodologies:</b> Agile (Scrum, Kanban)<br />
-                                    <b>Others:</b> Docker, Kubernetes, AWS, CI/CD, Git<br />
-                                </p>
-                            </div>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </section>
-                    <!--//section-->
-
-                    <section class="experience section">
-                        <div class="section-inner">
-                            <h2 class="heading">Work Experience</h2>
-                            <div class="content">
-                                <div class="item">
-                                    <h3 class="title">Frontend Developer - <span class="place"><a href="https://helpusdefend.com/">Toronto, ON</a></span> <span class="year">(Dec 2023 – Present)</span></h3>
-                                    <p>
-                                        •	Developed and optimized user interfaces using React and Redux, significantly enhancing user engagement and satisfaction. <br />
-                                        •	Improved page load times using SSR and lazy loading.<br />
-                                        •	Implemented AODA/WCAG-compliant UI, adding ARIA roles and semantic HTML.<br />
-                                        •	Delivered a smooth, secure checkout flow that increased conversion rates and improved accessibility for all users.<br />
-                                        •	Collaborated with backend developers to integrate RESTful APIs, improving data flow and reducing latency. <br />
-                                        •	Implemented responsive design principles, ensuring seamless user experiences across devices and browsers. <br />
-                                        •	Championed best practices in code quality and performance optimization, resulting in a more maintainable codebase. <br />
-                                    </p>
-                                </div>
-                                <div class="item">
-                                    <h3 class="title">Software Engineer - <span class="place"><a href="https://technobraingroup.com/">Techno Brain, Kampala, Uganda</a></span> <span class="year">(Jan 2021 – Nov 2023)</span></h3>
-                                    <p>
-                                        •	Led the design and implementation of scalable GraphQL microservices architecture using Node.js, NestJS, Go and Gin improving system modularity and deployment efficiency. <br />
-                                        •	Architected and developed complex React applications, enhancing user experiences and driving an increase in customer satisfaction scores. <br />
-                                        •	Integrated and optimized RESTful and GraphQL APIs for seamless data exchange between frontend and backend, resulting in an improvement in application performance. <br />
-                                        •	Developed comprehensive testing strategies using Jest, Mocha, and Testify to ensure code reliability, significantly reducing bugs and improving overall software quality. <br />
-                                        •	Spearheaded performance monitoring and tuning initiatives, proactively identifying bottlenecks and reducing downtime. <br />
-                                        •	Mentored junior developers, providing guidance on best practices in coding, testing, and deployment, fostering a collaborative team environment. <br />
-                                        •	Collaborated with cross-functional teams to define project scope, set timelines, and deliver high-quality software solutions on schedule. <br />
-                                        •	Implemented CI/CD pipelines using Docker and Kubernetes, streamlining the deployment process and increasing release frequency. <br />
-                                    </p>
-                                </div>
-                                <div class="item">
-                                    <h3 class="title">Software Developer - <span class="place"><a href="https://xeacia.com">Kampala, Uganda</a></span> <span class="year">(June 2017 - Dec 2020)</span></h3>
-                                    <p>
-                                        •	Assisted in developing RESTful APIs using JavaScript and Python contributing to backend services that improved application efficiency. <br />
-                                        •	Collaborated with senior developers to integrate third-party services, enhancing functionality and user experience. <br />
-                                        •	Participated in the frontend development of applications using React, gaining hands-on experience in creating interactive user interfaces. <br />
-                                        •	Supported the team in containerization efforts using Docker, helping streamline deployment processes and improve application scalability. <br />
-                                        •	Conducted debugging and testing of applications, ensuring code quality and performance through rigorous testing practices. <br />
-                                        •	Engaged in Agile methodologies, participating in daily stand-ups and sprint planning to improve project delivery. <br />
-                                    </p>
-                                </div>
-                            </div>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </section>
-                    <!--//section-->
-
-                    <section class="latest section">
-                        <div class="section-inner">
-                            <h2 class="heading">Latest Projects</h2>
-                            <div class="content">
-
-                                <hr class="divider" />
-                                <div class="item row">
-                                    <a class="col-md-4 col-sm-4 col-xs-12" href="https://thefloor.com/" target="_blank">
-                                        <img class="img-responsive project-image" src="assets/images/projects/thefloor.png" alt="TheFloor-Thumbnail" title="TheFloor" width="300" height="225"/>
-                                    </a>
-                                    <div class="desc col-md-8 col-sm-8 col-xs-12">
-                                        <h3 class="title"><a href="https://thefloor.com/" target="_blank">The Floor</a></h3>
-                                        <p>The Floor Project - The Floor empowers Creators and Supporters to engage in new ways. Supporters get exclusive access to their favourite Creators. Creators get seen and paid fairly. The Floor only carries creative content. Paying creators fairly and providing them with incredible tools. Creators can start a page, and receive donations for free or start their own events.</p>
-                                        <p>
-                                            •	Developed TheFloor.com's admin CMS using JavaScript, WebSockets, and GraphQL, achieving sub-second latency and significantly enhancing user experience. <br />
-                                            •	Integrated AWS and Docker to optimize server efficiency, reducing operational costs.<br />
-                                            •	Implemented real-time data synchronization features, ensuring users receive updates instantly.<br />
-                                            •	Created automated testing suites using Jest, ensuring high code coverage and reducing regression issues.<br />
-                                            •	Conducted user research and A/B testing to refine features based on user feedback, leading to an increase in user retention.<br />
-                                        </p>
-                                        <p>
-                                            <strong>Technology Stack</strong> - JavaScript, TypeScript, Node.js, Express.js, GraphQL, PostgreSQL, AWS, React.js, Redux, Version Control and CI & CD<br/>
-                                            <strong>Team Size - </strong> 9
-                                        </p>
-                                        <p><a class="more-link" href="https://thefloor.com/" target="_blank"><i class="fa fa-external-link"></i> Find out more</a></p>
-                                    </div>
-                                    <!--//desc-->
-                                </div>
-                                <!--//item-->
-
-                                <hr class="divider" />
-                                <div class="item row">
-                                    <a class="col-md-4 col-sm-4 col-xs-12" href="https://www.famunera.com" target="_blank">
-                                        <img class="img-responsive project-image" src="assets/images/projects/famunera.png" alt="Famunera-Thumbnail" title="Famunera" width="300" height="225"/>
-                                    </a>
-                                    <div class="desc col-md-8 col-sm-8 col-xs-12">
-                                        <h3 class="title"><a href="https://www.famunera.com" target="_blank">Famunera</a></h3>
-                                        <p>A fully-featured e-commerce platform using Node.js, React, and PostgreSQL, handling thousands of transactions per day, also suggested and developed a supply chain traceability system to enable exporters monitor products and track the document process.</p>
-                                        <p>
-                                            •	Led the development of a React, Node.js and PostgreSQL e-commerce platform, integrating GitHub workflow actions for faster deployments and ensuring 99.9% uptime.<br />
-                                            •	Designed a React web application for real-time data visualization, boosting organic traffic and enhancing user engagement.<br />
-                                            •	Implemented a secure payment gateway and enhanced security protocols, achieving compliance with industry standards.<br />
-                                            •	Collaborated with marketing teams to integrate SEO best practices, improving the platform's visibility and search rankings.<br />
-                                        </p>
-                                        <p>
-                                            <strong>Technology Stack</strong> - JavaScript, Nodejs, Express, PostgreSQL, Reactjs, Prisma, Redux, Git, GitHub<br/>
-                                            <strong>Team Size - </strong> 3
-                                        </p>
-                                        <p><a class="more-link" href="https://www.famunera.com" target="_blank"><i class="fa fa-external-link"></i> Find out more</a></p>
-                                    </div>
-                                    <!--//desc-->
-                                </div>
-                                <!--//item-->
-
-                                <hr class="divider" />
-                                <div class="item row">
-                                    <a class="col-md-4 col-sm-4 col-xs-12" href="https://tubayo.com/" target="_blank">
-                                        <img class="img-responsive project-image" src="assets/images/projects/tubayo.png" alt="Tubayo-Thumbnail" title="Tubayo" width="300" height="225"/>
-                                    </a>
-                                    <div class="desc col-md-8 col-sm-8 col-xs-12">
-                                        <h3 class="title"><a href="https://tubayo.com/" target="_blank">Tubayo</a></h3>
-                                        <p>Tubayo is an online travel marketplace that lets travellers book rooms and experiences with locals.</p>
-                                        <p>
-                                            •	Spearheaded the development of innovative web solutions using JavaScript and its frameworks, achieving significant performance improvements and user engagement.<br />
-                                            •	Collaborated with cross-functional teams to gather requirements, define project scope, and ensure timely delivery of high-quality software.<br />
-                                            •	Implemented best practices in coding, testing, and deployment, resulting in improved software quality and reduced bug rates.<br />
-                                            •	Introduced monitoring and logging solutions, enhancing application reliability and enabling proactive issue resolution.<br />
-                                            •	Engaged in regular code reviews and knowledge-sharing sessions, fostering a culture of continuous improvement within the team.<br />
-                                        </p>
-                                        <p>
-                                            <strong>Technology Stack</strong> - JavaScript, Nodejs, Express, MongoDB, Reactjs, Git, GitHub, Redux <br/>
-                                            <strong>Team Size - </strong> 2
-                                        </p>
-                                        <p><a class="more-link" href="https://tubayo.com/" target="_blank"><i class="fa fa-external-link"></i> Find out more</a></p>
-                                    </div>
-                                    <!--//desc-->
-                                </div>
-                                <!--//item-->
-
-                                <hr class="divider" />
-                                <div class="item row">
-                                    <a class="col-md-4 col-sm-4 col-xs-12" href="http://franklinowor.com/" target="_blank">
-                                        <img class="img-responsive project-image" src="assets/images/projects/franklin-owar.png" alt="Franklin Owar-Thumbnail" title="Franklin Owar" width="300" height="225"/>
-                                    </a>
-                                    <div class="desc col-md-8 col-sm-8 col-xs-12">
-                                        <h3 class="title"><a href="http://franklinowor.com/" target="_blank">Franklin Owar</a></h3>
-                                        <p>Side Project - Campaigning platform for Aspiring Member of Parliament West Budama - Eastern Uganda (2021 - 2026) <p>
-                                            <strong>Technology Stack</strong> - Html, Css, Bootstrap, Gulp, Scss <br/>
-                                            <strong>Team Size - </strong> 1
-                                        </p>
-                                        <p><a class="more-link" href="http://franklinowor.com/" target="_blank"><i class="fa fa-external-link"></i> Find out more</a></p>
-                                    </div>
-                                    <!--//desc-->
-                                </div>
-                                <!--//item-->
-
-                                <hr class="divider" />
-                                <div class="item row">
-                                    <a class="col-md-4 col-sm-4 col-xs-12" href="https://sms.saipali.education/v4isms" target="_blank">
-                                        <img class="img-responsive project-image" src="assets/images/projects/saipali-sms.png" alt="SMS - Saipali School Management System-Thumbnail" title="SMS - Saipali School Management System" width="300" height="225"/>
-                                    </a>
-                                    <div class="desc col-md-8 col-sm-8 col-xs-12">
-                                        <h3 class="title"><a href="https://sms.saipali.education/v4isms" target="_blank">Integrated School Management System (ISMS)</a></h3>
-                                        <p>Saipali Infotech Project - School Management Software for easing School activities like student registration, report making, attendance, accounts and more.</p>
-                                        <p>
-                                            <strong>Technology Stack</strong> - PHP, Codeiginiter, MySQL, JavaScript, Git, Linux, GitHub <br/>
-                                            <strong>Team Size - </strong> 5
-                                        </p>
-                                        <p><a class="more-link" href="https://sms.saipali.education/v4isms" target="_blank"><i class="fa fa-external-link"></i> Find out more</a></p>
-                                    </div>
-                                </div>
-                                <!--//item-->
-
-                                <!-- <hr class="divider" />
-                                <div class="item row">
-                                    <a class="col-md-4 col-sm-4 col-xs-12" href="https://swiftrenting.com/" target="_blank">
-                                        <img class="img-responsive project-image" src="assets/images/projects/swift-renting.png" alt="Swift Renting-Thumbnail" title="Swift Renting" width="300" height="225"/>
-                                    </a>
-                                    <div class="desc col-md-8 col-sm-8 col-xs-12">
-                                        <h3 class="title"><a href="https://swiftrenting.com/" target="_blank">Swift Renting</a></h3>
-                                        <p>Side Project - Stem for Rentals and Tenants management with online booking
-                                            <p><strong>Technology Stack</strong> - PHP, MySQL, JavaScript, Git, Linux <br/>
-                                            <strong>Team Size - </strong> 1
-                                        </p>
-                                        <p><a class="more-link" href="https://swiftrenting.com/" target="_blank"><i class="fa fa-external-link"></i> Find out more</a></p>
-                                    </div>
-                                </div> -->
-                                <!--//item-->
-                                
-                            </div>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </section>
-                    <!--//section-->
-                </div>
-                <!--//primary-->
-                <div class="secondary col-md-4 col-sm-12 col-xs-12">
-                    <aside class="info aside section">
-                        <div class="section-inner">
-                            <h2 class="heading sr-only">Basic Information</h2>
-                            <div class="content">
-                                <ul class="list-unstyled">
-                                    <li><i class="fa fa-map-marker"></i><span class="sr-only">Location:</span>292 Sherbourne St Toronto, ON, CA</li>
-                                    <li><i class="fa fa-envelope-o"></i><span class="sr-only">Email:</span><a href="mailto:walujoemmanuel@gmail.com" title="Mail to walujoemmanuel@gmail.com">walujoemmanuel@gmail.com</a></li>                                    
-                                    <li><i class="fa fa-file-pdf-o"></i><span class="sr-only">Resume:</span><a href="https://drive.google.com/file/d/13NZrG8_e-Sjjd5ZuQTz3eJuOTW8V-EbB/view?usp=sharing" title="Download CV in pdf" target="_blank">Download CV</a></li>                    
-                                </ul>
-                            </div>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </aside>
-                    <!--//aside-->
-
-                    <aside class="skills aside section">
-                        <div class="section-inner">
-                            <h2 class="heading">Skills</h2>
-                            <div class="content">
-                                <!-- <p class="intro">I have the following skills in programming</p> -->
-
-                                <div class="skillset">
-                                    <!--//item-->
-                                    <div class="item">
-                                        <h3 class="level-title">JavaScript, TypeScript, React.js, Node.js, Express.js<span class="level-label">Pro</span></h3>
-                                        <div class="level-bar">
-                                            <div class="level-bar-inner" data-level="90%">
-                                            </div>
-                                        </div>
-                                        <!--//level-bar-->
-                                    </div>
-                                    <div class="item">
-                                        <h3 class="level-title">Python, Golang, PHP &amp; Laravel<span class="level-label" data-toggle="tooltip" data-placement="left" data-animation="true" title="You can use the tooltip to add more info...">Expert</span></h3>
-                                        <div class="level-bar">
-                                            <div class="level-bar-inner" data-level="70%">
-                                            </div>
-                                        </div>
-                                        <!--//level-bar-->
-                                    </div>
-                                    <!--//item-->
-
-                                    <div class="item">
-                                        <h3 class="level-title">Database (SQL &amp; NOSQL) <span class="level-label">Pro</span></h3>
-                                        <div class="level-bar">
-                                            <div class="level-bar-inner" data-level="80%">
-                                            </div>
-                                        </div>
-                                        <!--//level-bar-->
-                                    </div>
-                                    <!--//item-->
-
-                                    <div class="item">
-                                        <h3 class="level-title">DevOps and Cloud (AWS, Azure & GCP) <span class="level-label">Advanced</span></h3>
-                                        <div class="level-bar">
-                                            <div class="level-bar-inner" data-level="50%">
-                                            </div>
-                                        </div>
-                                        <!--//level-bar-->
-                                    </div>
-                                    <!--//item-->
-
-                                    <div class="item">
-                                        <h3 class="level-title">Leadership and Management <span class="level-label">Beginner</span></h3>
-                                        <div class="level-bar">
-                                            <div class="level-bar-inner" data-level="20%">
-                                            </div>
-                                        </div>
-                                        <!--//level-bar-->
-                                    </div>
-                                    <!--//item-->
-                                    <p><a class="more-link" href="https://www.linkedin.com/in/walujo-emmanuel/" target="_blank"><i class="fa fa-external-link" title="View linkedin profile of Emmanuel Walujo"></i> More on Linkedin</a></p>
-                                </div>
-                            </div>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </aside>
-                    <!--//section-->
-
-                    <aside class="testimonials aside section">
-                        <div class="section-inner">
-                            <h2 class="heading">Testimonials</h2>
-                            <div class="content">
-                                <div class="item">
-                                    <blockquote class="quote">
-                                        <p><i class="fa fa-quote-left"></i>Emmanuel you are an Excellent team worker, we made our many assignments and projects together and you have put a lot of effort into it, Our efforts and teamwork brought us lot of appreciation, all the best Emmanuel.</p>
-                                    </blockquote>
-                                    <p class="source"><span class="name">Innocent Atwau</span><br /><span class="title">Software Development Team lead – Techno Brain</span></p>
-                                </div>
-                            </div>
-                            <!--//item-->
-                            <div class="item">
-                                <blockquote class="quote">
-                                    <p><i class="fa fa-quote-left"></i>Emmanuel is a pretty good developer and got a very good knowledge in development. Have ability to learn new things quicker. Have a great future ahead. Good luck.</p>
-                                </blockquote>
-                                <p class="source"><span class="name">Paul Balitema</span><br /><span class="title">Software Developer – The Floor</span></p>
-                            </div>
-                            <!--//item-->
-                            <div class="item">
-                                <blockquote class="quote">
-                                    <p><i class="fa fa-quote-left"></i>Emmanuel is a very sincere and hard working professional. Who has versatile hands on - Javascript, Node.js, React.js, Github, Bitbucket, PHP, Linux and more. Am sure he will add value to which ever organization he is working for. Good Luck!</p>
-                                </blockquote>
-                                <p class="source"><span class="name">Nicholas Bonny</span><br /><span class="title">Software Developer – Tubayo</span></p>
-                            </div>
-                            <!--//item-->
-                            <p><a class="more-link" href="https://www.linkedin.com/in/walujo-emmanuel/"><i class="fa fa-external-link" title="View linkedin profile of Emmanuel Walujo"></i> More on Linkedin</a></p>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </aside>
-                    <!--//section-->
-
-                    <aside class="education aside section">
-                        <div class="section-inner">
-                            <h2 class="heading">Education</h2>
-                            <div class="content">
-                                <div class="item">
-                                    <h3 class="title"><i class="fa fa-graduation-cap"></i> Bachelor of Science in Software Engineering</h3>
-                                    <h4 class="university"><a target="_blank" href="https://iuea.ac.ug/">International University of East Africa – Kampala, Uganda</a><span class="year"> (2013 – 2017)</span></h4>
-                                </div>
-                                <!--//item-->
-                            </div>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </aside>
-                    <!--//section-->
-
-                    <aside class="languages aside section">
-                        <div class="section-inner">
-                            <h2 class="heading">Languages</h2>
-                            <div class="content">
-                                <ul class="list-unstyled">
-                                    <li class="item">
-                                        <span class="title"><strong>English:</strong></span>
-                                        <span class="level">Professional <br class="visible-sm visible-xs"/><i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i></span>
-                                    </li>
-                                    <!--//item-->
-                                    <li class="item">
-                                        <span class="title"><strong>Luganda:</strong></span>
-                                        <span class="level">Native Speaker <br class="visible-sm visible-xs"/><i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i> <i class="fa fa-star"></i></span>
-                                    </li>
-                                </ul>
-                            </div>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </aside>
-                    <!--//section-->
-
-                    <aside class="list music aside section">
-                        <div class="section-inner">
-                            <h2 class="heading">Coding Music Genre</h2>
-                            <div class="content">
-                                <ul class="list-unstyled">
-                                    <li><i class="fa fa-headphones"></i> <a href="https://en.wikipedia.org/wiki/Contemporary_classical_music" target="_blank">Contemporary Classical Music</a></li>
-                                    <li><i class="fa fa-headphones"></i> <a href="https://en.wikipedia.org/wiki/Psychedelic_music" target="_blank">Psychedelia</a></li>
-                                    <li><i class="fa fa-headphones"></i> <a href="https://en.wikipedia.org/wiki/Ambient_music" target="_blank">Ambient</a></li>
-                                </ul>
-                            </div>
-                            <!--//content-->
-                        </div>
-                        <!--//section-inner-->
-                    </aside>
-                    <!--//section-->
-                </div>
-                <!--//secondary-->
-            </div>
-            <!--//row-->
-        </div>
-        <!--//masonry-->
-        <!-- ******FOOTER****** -->
-        <footer class="footer">
-            <div class="container text-center">
-                <!-- <small class="copyright">Designed and developed with <i class="fa fa-heart"></i> by <a href="https://walujoemmanuel.github.io/myportfolio" target="_blank">Emmanuel Walujo</a> for CV and Project Showcasing.</small> -->
-            </div>
-            <!--//container-->
-        </footer>
-        <!--//footer-->
-        <!-- Javascript -->
-        <script type="text/javascript" src="assets/plugins/jquery-1.11.3.min.js"></script>
-        <script type="text/javascript" src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-        <script type="text/javascript" src="assets/plugins/jquery-rss/dist/jquery.rss.min.js"></script>
-        <!-- custom js -->
-        <script type="text/javascript" src="assets/js/main.js"></script>
-    </body>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p><a class="mail" href="mailto:walujoemmanuel@gmail.com">walujoemmanuel@gmail.com</a></p>
+    <p class="acts"><a href="https://www.linkedin.com/in/emmanuel-walujo/">LinkedIn</a><a href="https://github.com/WalujoEmmanuel">GitHub</a><span>Toronto, ON</span></p>
+  </div>
+</footer>
+<script src="assets/js/portfolio.js"></script>
+</body>
 </html>
