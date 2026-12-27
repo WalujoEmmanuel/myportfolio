@@ -1,7 +1,7 @@
 // Shows all work, or only the points that matter for one kind of role.
 // Share a tailored link by adding #frontend or #backend to the address.
 (function () {
-  var titles = { all: 'Full stack developer', frontend: 'Frontend developer', backend: 'Backend developer' };
+  var titles = { all: 'Software engineer and full stack developer', frontend: 'Frontend developer', backend: 'Backend developer' };
   var buttons = document.querySelectorAll('[data-role]');
 
   function show(role) {
